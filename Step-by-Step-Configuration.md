@@ -8,7 +8,7 @@ When your bundle is complete (with all gems installed succesfully) you should se
 4. Create the database to support the application: Run 'rake db:create' or 'bundle exec rake db:create' (if the first one triggers a version conflict)  
 ![](https://github.com/governit/GovernIT/blob/master/public/GitHub%20-%20Images/4.png?raw=true)
 5. Create all the required tables and database models required to support the application: Run 'rake db:migrate' or 'bundle exec rake db:migrate' (if the first one triggers a version conflict)  
-![](https://github.com/governit/GovernIT/blob/master/public/GitHub%20-%20Images/5.png?raw=true)
+![](https://github.com/governit/GovernIT/blob/master/public/GitHub%20-%20Images/5.png?raw=true)  
 For each of the tables and migrations required, you should see a message like the following:  
 ![](https://github.com/governit/GovernIT/blob/master/public/GitHub%20-%20Images/6.png?raw=true)  
 After 23 files succesfully migrated, you can proceed.
@@ -20,4 +20,6 @@ Seed data to support 2 engines need to be loaded. After the progress message (an
 ![](https://github.com/governit/GovernIT/blob/master/public/GitHub%20-%20Images/9.png?raw=true)  
 And in your web browser you should see the home page of InvestIT:  
 ![](https://github.com/governit/GovernIT/blob/master/public/GitHub%20-%20Images/10.png?raw=true)  
-You are ready to use all the functionalities of GovernIT. The next pages provide tutorial videos showing all of them!
+You are ready to use all the functionalities of GovernIT. The next pages provide tutorial videos showing all of them!  
+
+[Continue](https://github.com/governit/GovernIT/wiki/Tutorial-Videos)
