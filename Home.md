@@ -5,9 +5,11 @@ An Information Technology (IT) governance model should provide control on the de
 
 Feel free to clone, install and configure your own instance of GovernIT with the following resources available:
 ### Configuration    
+Presenting all the required steps to download, install, configure and execute your own GovernIT local instance!
 * [Step-by-Step Configuration](https://github.com/governit/GovernIT/wiki/2.1-Step-by-Step-Configuration)   
 
-### Supported Analysis  
+### Supported Analysis   
+GovernIT was concibed to suport directly 2 main analysis inside any organization: 1) IT Governance Analysis, and 2) COBIT Process Prioritization:    
 * [Tutorial Videos] (https://github.com/governit/GovernIT/wiki/2.8-Tutorial-Videos)
      
 ### Documentation (for users)       
@@ -21,4 +23,5 @@ Below are presented a group of links with useful documentation, explaining the p
 * [Prioritization Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.7-Prioritization-Scenarios)      
 
 ### Documentation (for developers)        
+How GovernIT was developed? What design decisions were taken and what quality attributes were potentiated?
 * [Software Architecture](https://github.com/governit/GovernIT/wiki/2.9-Software-Architecture)   
