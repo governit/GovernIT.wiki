@@ -8,17 +8,17 @@ Feel free to clone, install and configure your own instance of GovernIT with the
 * [Step-by-Step Configuration](https://github.com/governit/GovernIT/wiki/2.1-Step-by-Step-Configuration)   
 
 ### Supported Analysis  
-* [Tutorial Videos] (https://github.com/governit/GovernIT/wiki/2.3-Tutorial-Videos)
+* [Tutorial Videos] (https://github.com/governit/GovernIT/wiki/2.8-Tutorial-Videos)
      
 ### Documentation (for users)       
 Below are presented a group of links with useful documentation, explaining the purpose of each module, and presenting (if exists) extended functionalities of the main components of GovernIT (not covered in the [tutorial videos](https://github.com/governit/GovernIT/wiki/2.3-Tutorial-Videos)):   
 
-* [IT Decisions - Extended](https://github.com/governit/GovernIT/wiki/2.1-IT-Decisions)   
-* [IT Governance Structures - Extended](https://github.com/governit/GovernIT/wiki/2.2-IT-Governance-Structures)       
-* [IT Decision Maps - Extended](https://github.com/governit/GovernIT/wiki/2.3-IT-Decision-Maps)      
-* [Risk Assessment Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.4-Risk-Assessment-Scenarios)      
-* [Goal Assessment Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.5-Goal-Assessment-Scenarios)      
-* [Prioritization Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.6-Prioritization-Scenarios)      
+* [IT Decisions - Extended](https://github.com/governit/GovernIT/wiki/2.2-IT-Decisions)   
+* [IT Governance Structures - Extended](https://github.com/governit/GovernIT/wiki/2.3-IT-Governance-Structures)       
+* [IT Decision Maps - Extended](https://github.com/governit/GovernIT/wiki/2.4-IT-Decision-Maps)      
+* [Risk Assessment Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.5-Risk-Assessment-Scenarios)      
+* [Goal Assessment Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.6-Goal-Assessment-Scenarios)      
+* [Prioritization Scenarios - Extended](https://github.com/governit/GovernIT/wiki/2.7-Prioritization-Scenarios)      
 
 ### Documentation (for developers)        
-* [Software Architecture](https://github.com/governit/GovernIT/wiki/2.4-Software-Architecture)   
+* [Software Architecture](https://github.com/governit/GovernIT/wiki/2.9-Software-Architecture)   
