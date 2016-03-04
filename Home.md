@@ -10,8 +10,14 @@ Presenting all the required steps to download, install, configure and execute yo
 
 ### Supported Analysis   
 GovernIT was concibed to suport directly 2 main analysis inside any organization: 1) IT Governance Analysis, and 2) COBIT Process Prioritization:    
-* [Tutorial Videos] (https://github.com/governit/GovernIT/wiki/2.8-Tutorial-Videos)
-     
+
+* IT Governance Analysis  
+The complete video can be found at:  
+<a href="https://youtu.be/oWiU_4ulUQo" target="_blank">IT Governance Analysis</a>  
+* COBIT Process Prioritization  
+The complete video can be found at:  
+<a href="https://youtu.be/B_Cb6fLMlBI" target="_blank">COBIT Process Prioritization</a>  
+
 ### Documentation (for users)       
 Below are presented a group of links with useful documentation, explaining the purpose of each module, and presenting (if exists) extended functionalities of the main components of GovernIT (not covered in the [tutorial videos](https://github.com/governit/GovernIT/wiki/2.3-Tutorial-Videos)):   
 
