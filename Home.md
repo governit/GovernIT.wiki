@@ -26,4 +26,4 @@ Below are presented a group of links with useful documentation, explaining the p
 
 ### Documentation (for developers)        
 How GovernIT was developed? What design decisions were taken and what quality attributes were potentiated?
-* [Software Architecture](https://github.com/governit/GovernIT/wiki/2.9-Software-Architecture)   
+* [Software Architecture](https://github.com/governit/GovernIT/wiki/2.8-Software-Architecture)   
