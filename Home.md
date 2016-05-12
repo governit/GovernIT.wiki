@@ -16,8 +16,8 @@ How was GovernIT developed? Which design decisions were taken and which quality 
 Below are a group of links that contain useful documentation, explain the purpose of each module, and present (where possible) extended functionalities of the main components of GovernIT:
 
 GovernIT was conceived to directly support two main analysis within any organization:   
-* <a href="https://youtu.be/oWiU_4ulUQo" target="_blank">IT Governance Analysis [Tutorial Video]</a>  
-* <a href="https://youtu.be/B_Cb6fLMlBI" target="_blank">COBIT Process Prioritization [Tutorial Video]</a>   
+* <a href="https://youtu.be/PZNMqmm9Euk" target="_blank">IT Governance Analysis [Tutorial Video]</a>  
+* <a href="https://youtu.be/MprRrXgPxvY" target="_blank">COBIT Process Prioritization [Tutorial Video]</a>   
 
 Extended Functionalities:   
 * [IT Decisions - Extended](https://github.com/governit/GovernIT/wiki/2.2-IT-Decisions)   
